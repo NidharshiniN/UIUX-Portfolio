@@ -22,6 +22,12 @@ Here you'll find:
 - Figma
 - Git & GitHub
 - Canva (occasionally)
+## 📱 Photography App (Prototype)
+
+**Status:** Front-end UI Prototype (Created using Figma AI)
+
+🔗 Prototype:
+https://www.figma.com/make/XDIpOy9APTDbmVNSGkkjKq/Photography-app-Pixora?fullscreen=1&t=SZgwMblVXpbIkBGU-1&code-node-id=0-6
 
 ## 🌱 Currently Learning
 
